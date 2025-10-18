@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conférence Web 2025</title>
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <h1>Conférence Web 2025</h1>
+        <p>Le futur du développement web à portée de main</p>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#programme">Programme</a></li>
+                <li><a href="#intervenants">Intervenants</a></li>
+                <li><a href="#tarifs">Tarifs</a></li>
+                <li><a href="#inscription">Inscription</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== ACCUEIL ===== -->
+    <main>
+        <section id="accueil">
+            <h2>Bienvenue à la Conférence Web 2025</h2>
+            <p>Un événement unique réunissant les experts du web, du design et de l’innovation numérique.</p>
+            <p><strong>Date :</strong> 15 au 17 mars 2025 — <strong>Lieu :</strong> Palais des Congrès d’Abidjan</p>
+            <a href="#inscription">S’inscrire maintenant</a>
+            <figure>
+                <img src="images/conference.jpg" alt="Photo de la salle de conférence Web 2025" width="600">
+                <figcaption>Une immersion dans l’univers du web moderne</figcaption>
+            </figure>
+        </section>
+
+        <!-- ===== PROGRAMME ===== -->
+        <section id="programme">
+            <h2>Programme</h2>
+            <p>Objectifs de la conférence :</p>
+            <ul>
+                <li>Découvrir les dernières tendances du web.</li>
+                <li>Rencontrer les professionnels du secteur.</li>
+                <li>Participer à des ateliers pratiques.</li>
+            </ul>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Heure</th>
+                        <th>Salle</th>
+                        <th>Sujet</th>
+                        <th>Orateur</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2">09h00 - 10h30</td>
+                        <td>A</td>
+                        <td>HTML5 et accessibilité</td>
+                        <td>Marie Kouadio</td>
+                    </tr>
+                    <tr>
+                        <td>B</td>
+                        <td colspan="2">Atelier pratique : Concevoir une page web sémantique</td>
+                    </tr>
+                    <tr>
+                        <td>11h00 - 12h30</td>
+                        <td>C</td>
+                        <td>Le futur de l’IA dans le développement web</td>
+                        <td>Dr. Issa Traoré</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- ===== INTERVENANTS ===== -->
+        <section id="intervenants">
+            <h2>Nos Intervenants</h2>
+
+            <article>
+                <h3>Marie Kouadio</h3>
+                <img src="images/marie.jpg" alt="Photo de Marie Kouadio" width="150">
+                <p><em>Développeuse Front-End Senior</em></p>
+                <p>Spécialiste de l’accessibilité web et formatrice en HTML5/CSS3.</p>
+                <p><a href="https://linkedin.com/in/mariekouadio" target="_blank">Profil LinkedIn</a></p>
+            </article>
+
+            <article>
+                <h3>Dr. Issa Traoré</h3>
+                <img src="images/issa.jpg" alt="Photo de Dr Issa Traoré" width="150">
+                <p><em>Chercheur en Intelligence Artificielle</em></p>
+                <p>Il explore l’impact de l’IA sur les technologies web et l’éducation numérique.</p>
+                <p><a href="https://linkedin.com/in/issatraore" target="_blank">Profil LinkedIn</a></p>
+            </article>
+
+            <article>
+                <h3>Fatou Bamba</h3>
+                <img src="images/fatou.jpg" alt="Photo de Fatou Bamba" width="150">
+                <p><em>UX Designer</em></p>
+                <p>Experte en conception centrée utilisateur et expérience digitale inclusive.</p>
+                <p><a href="https://linkedin.com/in/fatoubamba" target="_blank">Profil LinkedIn</a></p>
+            </article>
+        </section>
+
+        <!-- ===== TARIFS ===== -->
+        <section id="tarifs">
+            <h2>Tarifs</h2>
+            <ul>
+                <li><strong>Étudiant :</strong> 25 000 FCFA — Accès à toutes les conférences du jour 1</li>
+                <li><strong>Standard (⭐ Recommandé) :</strong> 50 000 FCFA — Accès complet + attestation</li>
+                <li><strong>Pro :</strong> 80 000 FCFA — Accès complet + repas + session VIP</li>
+            </ul>
+        </section>
+
+        <!-- ===== INSCRIPTION ===== -->
+        <section id="inscription">
+            <h2>Inscription</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Formulaire d’inscription</legend>
+
+                    <label for="nom">Nom complet :</label>
+                    <input type="text" id="nom" name="nom" required><br><br>
+
+                    <label for="email">Email :</label>
+                    <input type="email" id="email" name="email" required><br><br>
+
+                    <label for="formule">Formule :</label>
+                    <select id="formule" name="formule" required>
+                        <option value="">-- Choisir une formule --</option>
+                        <option value="etudiant">Étudiant</option>
+                        <option value="standard">Standard</option>
+                        <option value="pro">Pro</option>
+                    </select><br><br>
+
+                    <label>
+                        <input type="checkbox" name="cgu" required> J’accepte les conditions générales d’utilisation
+                    </label><br><br>
+
+                    <input type="submit" value="Envoyer">
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>Contact : <a href="mailto:contact@conferenceweb2025.com">contact@conferenceweb2025.com</a></p>
+        <p><a href="#accueil">Haut de page</a></p>
+        <p>&copy; 2025 Conférence Web — Mentions légales</p>
+    </footer>
+
+</body>
+
+</html>
